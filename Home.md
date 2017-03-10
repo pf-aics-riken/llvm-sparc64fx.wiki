@@ -1,10 +1,8 @@
 ## Defects
 
 * ctors/dtors (or initializers specified by attributes) do not work.
-* C++ exceptions do not work.
+* C++ exceptions do not work.  The patch disables generation of CFI information, because the assembler (of FX10) does not accept pseudo-instructions of CFI.
 * Floating-point comparisons by FCMP (generating result in registers) do not properly generate results on orderedness.
-
-``For exceptions, the assembler does not accept pseudo-instructions of CFI and the patch disables generation of CFI information.``
 
 ## TODO
 
