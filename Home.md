@@ -16,3 +16,4 @@
 
 ## LNT (nightly test) Result Summary
 
+[report.simple.txt](report.simple.txt)
