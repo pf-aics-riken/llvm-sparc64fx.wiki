@@ -1,15 +1,18 @@
-## TODO
-
-* Let work ctors/dtors (or initializers specified by attributes).
-* Let work C++ exceptions.
-* Make floating-point comparisons by FCMP (generating result in registers) properly generate results on orderedness.
-* Code cost model.
-* Code reciprocals.
-
 ## Defects
 
-* 4-SIMD instructions are not coded at all.
-* Masked stores (STFR, STDFR) are not generated.
-* Element swap of SIMD FMA is not utilized.
-* Integer SIMD instructions are not generated.
-* Modifications should conflict with the original code of SPARC V9.
+* ctors/dtors (or initializers specified by attributes) do not work.
+* C++ exceptions do not work.
+* Floating-point comparisons by FCMP (generating result in registers) do not properly generate results on orderedness.
+
+## TODO
+
+* Code cost model.
+* Code reciprocals.
+* Code 4-SIMD instructions.
+* Code masked stores (STFR, STDFR).
+* Code element swap of SIMD FMA.
+* Code integer SIMD instructions.
+* Make the original SPARC V9 work by removing conflicts with the modifications.
+
+## LNT (nightly test) Result Summary
+
