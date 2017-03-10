@@ -4,8 +4,11 @@
 * C++ exceptions do not work.
 * Floating-point comparisons by FCMP (generating result in registers) do not properly generate results on orderedness.
 
+``For exceptions, the assembler does not accept pseudo-instructions of CFI and the patch disables generation of CFI information.``
+
 ## TODO
 
+* Make all LNT tests pass (except for ctors/dtors and exceptions).
 * Code cost model.
 * Code reciprocals.
 * Code 4-SIMD instructions.
