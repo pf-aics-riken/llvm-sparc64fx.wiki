@@ -16,4 +16,5 @@
 
 ## LNT (nightly test) Result Summary
 
-[report.simple.txt](report.simple.txt)
+[report.simple.txt](report.simple.txt) as of 2017-03-09. The text is very wide.
+"*" means failures with "CC" column is for compilation, "Exec" column is for execution.
