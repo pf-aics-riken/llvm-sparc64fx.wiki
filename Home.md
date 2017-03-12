@@ -2,7 +2,7 @@
 
 * ctors/dtors (or initializers specified by attributes) do not work.
 * C++ exceptions do not work.  The patch disables generation of CFI (Call Frame Information), because the assembler (of FX10) does not accept pseudo-instructions of CFI.
-* Floating-point comparisons by FCMP (generating result in registers) do not properly generate results on orderedness.
+* Floating-point comparisons by FCMP (generating a result in registers) do not properly generate results on orderedness.
 
 ## TODO
 
