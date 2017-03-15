@@ -20,12 +20,17 @@
 [report.simple.txt](report.simple.txt) as of 2017-03-09. The text is very wide.
 "*" means failures, where "CC" column is for compilation, "Exec" column is for execution.
 
+## Tips
+
+* Vector loads/stores are rarely generated because of the strict alignment requirement (aligned to the vector length).
+It may need annotations to pointers to generate them.
+
 ## References
 
 Fujitsu HPC Platform Documents (English pages are missing):
 * http://www.fujitsu.com/jp/solutions/business-technology/tc/catalog/
 
-Specification Documents of Fujitsu SPARC64 HPC-ACE Extensions
+Specification Documents of Fujitsu SPARC64 HPC-ACE Extensions:
 * [SPARC64 VIIIfx Extensions](http://www.fujitsu.com/downloads/JP/archive/imgjp/jhpc/sparc64viiifx-extensions.pdf) (HPC-ACE used in K Computer)
 * [SPARC64 IVfx Extensions](http://img.jp.fujitsu.com/downloads/jp/jhpc/sparc64ixfx-extensions.pdf) (HPC-ACE used in FX10)
 * [SPARC64 XIfx Extensions](http://www.fujitsu.com/jp/Images/sparc64xifx-extensionsj.pdf) (in Japanese) (HPC-ACE2 used in FX100)
