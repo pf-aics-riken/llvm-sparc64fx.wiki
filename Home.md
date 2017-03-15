@@ -20,8 +20,9 @@
 [report.simple.txt](report.simple.txt) as of 2017-03-09. The text is very wide.
 "*" means failures, where "CC" column is for compilation, "Exec" column is for execution.
 
-## Tips
+## Restrictions
 
+* It needs to specify the processor as "-mcpu=s64fx8".
 * Vector loads/stores are rarely generated because of the strict alignment requirement (aligned to the vector length).
 It may need annotations to pointers to generate them.
 
