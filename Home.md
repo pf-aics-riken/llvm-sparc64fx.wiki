@@ -13,12 +13,14 @@
 * Code masked stores (STFR, STDFR).
 * Code element swap of SIMD FMA.
 * Code integer SIMD instructions.
+* Support SIMD intrinsics.
 * Make the original SPARC V9 work by removing conflicts with the modifications.
 
 ## LNT (nightly test) Result Summary
 
 [report.simple.txt](report.simple.txt) as of 2017-03-09. The text is very wide.
 "*" means failures, where "CC" column is for compilation, "Exec" column is for execution.
+Failure count is about 100/500.  It is BAD, but it is in some part due to C++ constructors and exceptions.
 
 ## Restrictions
 
@@ -35,3 +37,7 @@ Specification Documents of Fujitsu SPARC64 HPC-ACE Extensions:
 * [SPARC64 VIIIfx Extensions](http://www.fujitsu.com/downloads/JP/archive/imgjp/jhpc/sparc64viiifx-extensions.pdf) (HPC-ACE used in K Computer)
 * [SPARC64 IVfx Extensions](http://img.jp.fujitsu.com/downloads/jp/jhpc/sparc64ixfx-extensions.pdf) (HPC-ACE used in FX10)
 * [SPARC64 XIfx Extensions](http://www.fujitsu.com/jp/Images/sparc64xifx-extensionsj.pdf) (in Japanese) (HPC-ACE2 used in FX100)
+
+## Acknowledgment
+
+The coding is done by ***, under a contract with RIKEN AICS.  All remaining bugs are responsibility of zzmatu.
