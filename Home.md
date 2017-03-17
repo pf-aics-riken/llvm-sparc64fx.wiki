@@ -4,6 +4,12 @@
 * C++ exceptions do not work.  The patch disables generation of CFI (Call Frame Information), because the assembler (of FX10) does not accept pseudo-instructions of CFI.
 * Floating-point comparisons by FCMP (generating a result in registers) do not properly generate results on orderedness.
 
+## LNT (nightly test) Result Summary
+
+[report.simple.txt](report.simple.txt) as of 2017-03-09. The text is very wide.
+"*" means failures, where "CC" column is for compilation, "Exec" column is for execution.
+Failure count is about 100/500.  It is VERY BAD, but it is in some part due to C++ constructors and exceptions.
+
 ## TODO
 
 * Make all LNT tests pass (except for ctors/dtors and exceptions).
@@ -16,13 +22,7 @@
 * Support SIMD intrinsics.
 * Make the original SPARC V9 work by removing conflicts with the modifications.
 * Assign Dwarf numbers to the extended registers.
-Note they are incomplete yet for SPARC V9, and also V8 and V9 have incompatible assignments.
-
-## LNT (nightly test) Result Summary
-
-[report.simple.txt](report.simple.txt) as of 2017-03-09. The text is very wide.
-"*" means failures, where "CC" column is for compilation, "Exec" column is for execution.
-Failure count is about 100/500.  It is BAD, but it is in some part due to C++ constructors and exceptions.
+Note they are incomplete yet for SPARC V9, and also V8 and V9 have incompatible assignments in GCC.
 
 ## Restrictions
 
