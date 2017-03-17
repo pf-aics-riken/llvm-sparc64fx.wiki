@@ -42,3 +42,5 @@ Specification Documents of Fujitsu SPARC64 HPC-ACE Extensions:
 
 The coding was done by ***, under a contract with RIKEN AICS.
 But, the code was reviewed by zzmatu and all remaining bugs are his responsibility.
+
+Part of the results is obtained by using K Computer at RIKEN AICS.
