@@ -27,10 +27,15 @@ Note they are incomplete yet for SPARC V9, and also V8 and V9 have incompatible 
 ## Restrictions
 
 * It needs to specify the processor as "-mcpu=s64fx8".
+Code generation for SPARC V9 should be broken by the conflict with the modifications.
 * Vector loads/stores are rarely generated because of the strict alignment requirement (aligned to the vector length).
 It may need annotations to pointers to generate them.
 
 ## References
+
+The extensions of the Fujitsu HPC-ACE extension are in summary:
+* a large number of registers: 64 integer, 256 floating-point registers
+* SIMD instructions with 128 vector registers (2-SIMD for ACE1, and 4-SIMD for ACE2)
 
 Fujitsu HPC Platform Documents (English pages are missing):
 * http://www.fujitsu.com/jp/solutions/business-technology/tc/catalog/
