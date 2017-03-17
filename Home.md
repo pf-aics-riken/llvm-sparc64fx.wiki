@@ -15,6 +15,8 @@
 * Code integer SIMD instructions.
 * Support SIMD intrinsics.
 * Make the original SPARC V9 work by removing conflicts with the modifications.
+* Assign Dwarf numbers to the extended registers.
+Note they are incomplete yet for SPARC V9, and also V8 and V9 have incompatible assignments.
 
 ## LNT (nightly test) Result Summary
 
