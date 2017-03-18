@@ -42,7 +42,6 @@ Replace CLANG by a shell script.
   --target=sparcv9-unknown-linux-gnu \
   -mcpu=s64fx8 \
   -I/opt/aics/gcc/gcc620/sparc64-unknown-linux-gnu/include/c++/6.2.0 \  
-  '-Asystem(unix)' \
   -Dunix -D__unix -D__unix__ \
   -Dlinux -D__linux -D__linux__ \
   -Dsparc -D__sparc -D__sparc__ \
