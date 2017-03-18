@@ -38,7 +38,7 @@ It may need annotations to pointers to generate them.
 ## References
 
 The extensions of the Fujitsu HPC-ACE extension are in summary:
-* a large number of registers: 64 integer, 256 floating-point registers
+* A large number of registers: 64 integer, 256 floating-point registers
 * SIMD instructions with 128 vector registers (2-SIMD for ACE1, and 4-SIMD for ACE2)
 
 Fujitsu HPC Platform Documents (English pages are missing):
