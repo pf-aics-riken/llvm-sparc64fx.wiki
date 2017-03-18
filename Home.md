@@ -1,3 +1,7 @@
+## Build
+
+The procedure is in: https://github.com/pf-aics-riken/llvm-sparc64fx/wiki/build
+
 ## Defects
 
 * ctors/dtors (or initializers specified by attributes) do not work.
