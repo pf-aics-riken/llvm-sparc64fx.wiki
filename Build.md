@@ -8,7 +8,7 @@ It modifies a file "lib/Basic/Targets.cpp".
 
 ```
 % cd cfe-3.9.1.src
-% git apply ../clang-patch-cfe-3.9.1.src.txt
+% git apply ../llvm-sparc64fx/lib/Target/Sparc/clang-patch-cfe-3.9.1.src.txt
 ```
 
 ## Build LLVM
@@ -70,7 +70,7 @@ Add links of commands to make them visible to CLANG.
 ```
 
 Replace LD by a shell script.
-It drops the arguments that CLANG adds but AS does not understand.
+It drops the arguments that CLANG adds but LD does not understand.
 
 ```
 % cat sparcv9-unknown-linux-gnu-ld
