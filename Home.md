@@ -29,7 +29,7 @@ Failure count is about 100/500.  It is VERY BAD, but it is in some part due to C
 * Make all LNT tests pass (except for ctors/dtors and exceptions).
 * Code cost model.
 * Code reciprocals.
-* Code 4-SIMD instructions.
+* Test 4-SIMD instructions.
 * Code masked stores (STFR, STDFR).
 * Code element swap of SIMD FMA.
 * Code integer SIMD instructions.
