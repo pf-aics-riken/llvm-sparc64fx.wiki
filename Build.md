@@ -21,6 +21,20 @@ Building is as usual.
 % make install
 ```
 
+As an example, usual arguments to cmake are as follows:
+
+```
+cmake -G "Unix Makefiles" \
+-DCMAKE_C_COMPILER=gcc \
+-DCMAKE_CXX_COMPILER=g++ \
+-DCMAKE_INSTALL_PREFIX=/opt/aics/llvm/llvms64fx \
+-DLLVM_TARGETS_TO_BUILD="Sparc" \
+-DLLVM_TARGET_ARCH=sparcv9 \
+-DLLVM_DEFAULT_TARGET_TRIPLE=sparcv9-unknown-linux-gnu \
+-DLLVM_EXTERNAL_CLANG_SOURCE_DIR=../cfe-3.9.1.src \
+-DCMAKE_BUILD_TYPE=Release \
+../llvm-sparc64fx
+```
 ## Install Additional Commands
 
 Copy libraries of GCC to simplify setting LD_LIBRARY_PATH, by which LLVM/CLANG are compiled with.
